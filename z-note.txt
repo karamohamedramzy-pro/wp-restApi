@@ -1,0 +1,4 @@
+
+post man :
+https://learning.local/wp-json/api/usuario
+
